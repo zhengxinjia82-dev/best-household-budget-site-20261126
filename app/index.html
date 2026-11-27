@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Ledger — Alvarez family budget</title>
+<meta name="description" content="The Alvarez household budget: $4,850 a month in, 12 months of spending, 10 budget categories, 37 November expenses, 6 savings goals — every total live.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <p class="brand-mark">Home Ledger</p>
+    <p class="brand-sub">The Alvarez household &middot; November 2026</p>
+  </div>
+  <p class="top-figures">Take-home <strong>$4,850</strong> &middot; Spent <strong id="top-spent">$3,334.75</strong> &middot; Left to save <strong id="top-leftover">$1,515.25</strong></p>
+</header>
+<div class="layout">
+  <aside class="leftcol">
+    <nav id="main-nav" aria-label="Sections"></nav>
+    <section class="card household-card">
+      <h2>The family</h2>
+      <ul>
+        <li><strong>Daniel Alvarez</strong> &mdash; software support specialist, $3,150/mo</li>
+        <li><strong>Maya Alvarez</strong> &mdash; part-time dental hygienist, $1,700/mo</li>
+        <li><strong>Sofia Alvarez</strong> &mdash; 2nd grade, age 7</li>
+      </ul>
+      <p class="muted">Two-bedroom apartment, Maple Court Apartments (renting). One car: a 2013 Honda Civic.</p>
+    </section>
+    <section class="card">
+      <h2>Keyboard shortcuts</h2>
+      <p class="muted"><kbd>1</kbd>&ndash;<kbd>7</kbd> jump between sections (in your browser, use the links above);
+      <kbd>Ctrl</kbd>+<kbd>P</kbd> prints the ledger.</p>
+    </section>
+  </aside>
+  <main id="view" class="maincol" aria-live="polite"></main>
+  <aside id="sidebar" class="rightcol" aria-label="At a glance"></aside>
+</div>
+<footer class="toolbar">
+  <button class="btn primary" id="add-expense-btn" type="button">+ Add expense</button>
+  <button class="btn" id="print-btn" type="button">Print ledger</button>
+  <span class="muted">Home Ledger runs entirely offline from its own files. Figures are the Alvarez
+  household&rsquo;s November 2026 ledger, Nov 1&ndash;26, plus the 12 months before it.</span>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
